@@ -31,6 +31,7 @@ Machine Learning Algorithms:
 - Logistic Regression
 - Decision Tree
 - Random Forest
+- Dummy Classifier (baseline)
 
 Technologies:
 - Python
@@ -49,8 +50,10 @@ How to Run the Project:
 4. Update the dataset file path if necessary.
 5. Run the notebook cells in order.
 
+A fixed random state of 42 was used during dataset splitting and model development to support reproducibility.
+
 Project Status:
-Currently in development.
+Completed - December 2026
 
 Disclaimer:
 This project is intended for academic research purposes and is not intended to provide a medical diagnosis.
